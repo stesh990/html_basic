@@ -1,0 +1,46 @@
+.Fruits{
+    color: blueviolet;
+    border: 2px solid black;
+    background-color:azure;
+    padding: 15px;
+    margin: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.football{
+    color: aquamarine;
+    padding: 20px;
+    margin: 20px;
+    background-color: beige;
+    border: 3px dotted black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+
+
+
+}
+#computers{
+    color: blue;
+    padding: 17px;
+    margin: 17px;
+    background-color: aqua;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    border: 4px dotted black;
+}
+
+table{
+    border-collapse: collapse;
+    width: 70%;
+}
+th,td{
+    border: 3px solid black;
+    color: blue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+
+}
+ 

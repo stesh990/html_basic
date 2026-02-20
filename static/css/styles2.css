@@ -1,0 +1,21 @@
+body{
+    background-color: aqua;
+}
+table{
+    width: 75%;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 15px;
+    margin: 15px;
+    color: blue;
+    background-color: aquamarine;
+    border: 5px solid black;
+}
+th{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    border: 4px solid brown;
+    background-color: antiquewhite;
+
+}
